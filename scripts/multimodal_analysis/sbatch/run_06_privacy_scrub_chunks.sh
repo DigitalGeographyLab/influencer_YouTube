@@ -1,0 +1,36 @@
+#!/bin/bash
+
+#SBATCH --account=project_2006782
+#SBATCH --time=00:30:00
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=1
+#SBATCH --gres=gpu:gh200:1
+#SBATCH --mem=16G
+#SBATCH --partition=gpumedium
+
+# Scrub personal information from fused chunks.
+
+# Stop the job when a command fails.
+set -e
+
+echo "Starting privacy NER scrub job at $(date)"
+
+# Load the shared GPU container configuration.
+VLLM_WRAPPER_BASE=/appl/soft/manual/aida/aarch64/vllm/wrappers/0.19.1
+export VIRTUAL_ENV=/projappl/project_2006782/leyixu/gpu-env
+export _O_SOURCE=/dev/null
+# Allow the wrapper’s internal checks to run without stopping the job.
+set +e
+source "$VLLM_WRAPPER_BASE/common.sh"
+set -e
+
+# Resolve the analysis directory from the script location.
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+MODEL_KEY="${1:?Usage: sbatch run_06_privacy_scrub_chunks.sh <llava_next|qwen3_vl>}"
+
+echo "Running 06_privacy_scrub_chunks.py --model_key $MODEL_KEY..."
+# Scrub fused text in place while preserving its structure.
+singularity --silent exec --nv "$VLLM_WRAPPER_BASE/$CONTAINER_IMAGE" python3 pipeline/06_privacy_scrub_chunks.py --model_key "$MODEL_KEY"
+
+echo "Privacy NER scrub job finished at $(date)"

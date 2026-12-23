@@ -1,0 +1,3590 @@
+[
+  {
+    "id": 1,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bird watching",
+                "Bushcraft",
+                "Hiking",
+                "Nature photography",
+                "Outdoor dining"
+              ]
+            },
+            "id": "mfbTJq9rhJ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Lifestyle",
+                "Nature aesthetic enjoyment",
+                "Relaxation"
+              ]
+            },
+            "id": "eS_nRlRRae",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T10:58:54.579987Z",
+        "updated_at": "2026-08-25T11:39:11.648570Z",
+        "draft_created_at": "2026-08-25T10:23:56.104847Z",
+        "lead_time": 584.68,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "eaf38dfd-6ba2-4c74-b409-a1c7e73add7a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 1,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425011Z",
+    "updated_at": "2026-08-25T11:39:11.678551Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 2,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bird watching",
+                "Nature photography"
+              ]
+            },
+            "id": "0mzz6UmHMR",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Lifestyle"
+              ]
+            },
+            "id": "LqMp0m7CeN",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T10:22:06.195738Z",
+        "updated_at": "2026-08-25T10:22:06.195765Z",
+        "draft_created_at": "2026-08-25T10:16:11.219122Z",
+        "lead_time": 448.658,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0a179408-cd78-487e-aa93-aef8fe516470",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 2,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425096Z",
+    "updated_at": "2026-08-25T10:22:06.220299Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 3,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bear watching",
+                "Biking",
+                "Boating",
+                "Fishing",
+                "Nature photography",
+                "Outdoor dining"
+              ]
+            },
+            "id": "I4B3lmacHU",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Nature skill development"
+              ]
+            },
+            "id": "bb7Nrbgxnx",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:10:24.626647Z",
+        "updated_at": "2026-08-25T11:10:24.626668Z",
+        "draft_created_at": "2026-08-25T10:59:18.596752Z",
+        "lead_time": 688.045,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5cf88296-7c6d-4667-87a2-e3b3b6df4f36",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 3,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425186Z",
+    "updated_at": "2026-08-25T11:10:24.647931Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 4,
+    "annotations": [
+      {
+        "id": 4,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Lifestyle"
+              ]
+            },
+            "id": "eICcYTHEIR",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Sightseeing",
+                "Vanlife traveling"
+              ]
+            },
+            "id": "QNrL4IINwE",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:15:10.541305Z",
+        "updated_at": "2026-08-25T11:34:01.295336Z",
+        "draft_created_at": "2026-08-25T11:10:51.700045Z",
+        "lead_time": 291.339,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ba889cf6-3001-4992-b4a0-9e75171c4bb9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 4,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425249Z",
+    "updated_at": "2026-08-25T11:34:01.326648Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 5,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking"
+              ]
+            },
+            "id": "5SkoEo0JP_",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "oPerj0Csil",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:19:25.340314Z",
+        "updated_at": "2026-08-25T11:19:25.340332Z",
+        "draft_created_at": "2026-08-25T11:15:55.571709Z",
+        "lead_time": 252.808,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "9e78274f-c35b-4b34-bfac-64bcccaaa9c2",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 5,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425280Z",
+    "updated_at": "2026-08-25T11:19:25.365515Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 6,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Outdoor dining",
+                "Swimming",
+                "Vanlife traveling"
+              ]
+            },
+            "id": "550o5zC3Fm",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "toMyN52-tf",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:27:32.210399Z",
+        "updated_at": "2026-08-25T11:27:32.210417Z",
+        "draft_created_at": "2026-08-25T11:22:05.024373Z",
+        "lead_time": 484.672,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e34a6958-23a5-4631-9ac5-544146071bc9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425328Z",
+    "updated_at": "2026-08-25T11:27:32.235498Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 7,
+    "annotations": [
+      {
+        "id": 7,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bushcraft",
+                "Camping",
+                "Outdoor dining",
+                "Nature product collection"
+              ]
+            },
+            "id": "CYsNvbY0S-",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "42dfiTmlCQ",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:39:36.339474Z",
+        "updated_at": "2026-08-25T11:39:36.339493Z",
+        "draft_created_at": "2026-08-25T11:28:17.066361Z",
+        "lead_time": 441.307,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d7c1637d-eda4-4937-8fae-b9cc7962b91c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 7,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425416Z",
+    "updated_at": "2026-08-25T11:39:36.362729Z",
+    "allow_skip": true,
+    "inner_id": 7,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 8,
+    "annotations": [
+      {
+        "id": 8,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking"
+              ]
+            },
+            "id": "vavp8_HVCh",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "v1a8arFwBn",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:46:30.985317Z",
+        "updated_at": "2026-08-25T11:46:30.985347Z",
+        "draft_created_at": "2026-08-25T11:41:23.677551Z",
+        "lead_time": 408.137,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "da51f4eb-94b1-4029-847d-01277c8e21d0",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 8,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425467Z",
+    "updated_at": "2026-08-25T11:46:31.008466Z",
+    "allow_skip": true,
+    "inner_id": 8,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 9,
+    "annotations": [
+      {
+        "id": 9,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Skiing"
+              ]
+            },
+            "id": "aGubH2oHe1",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "4o0VXWakIX",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T11:54:01.198714Z",
+        "updated_at": "2026-08-25T11:54:01.198732Z",
+        "draft_created_at": "2026-08-25T11:47:39.499435Z",
+        "lead_time": 448.118,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ab1221f9-0653-4bcf-bdcf-0b63a6bb09e5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 9,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425503Z",
+    "updated_at": "2026-08-25T11:54:01.219056Z",
+    "allow_skip": true,
+    "inner_id": 9,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 10,
+    "annotations": [
+      {
+        "id": 10,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bushcraft",
+                "Camping",
+                "Sightseeing",
+                "Skiing"
+              ]
+            },
+            "id": "uGtoxf3b-a",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "IdiD3VCoxA",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-08-25T12:03:21.177470Z",
+        "updated_at": "2026-08-25T12:03:21.177496Z",
+        "draft_created_at": "2026-08-25T11:54:32.657636Z",
+        "lead_time": 557.798,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3a4280c8-a965-412b-b46a-6c7dc0be4546",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425554Z",
+    "updated_at": "2026-08-25T12:03:21.203995Z",
+    "allow_skip": true,
+    "inner_id": 10,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 11,
+    "annotations": [
+      {
+        "id": 11,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking"
+              ]
+            },
+            "id": "yOvzk18U42",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "oU9SktAtiZ",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:25:07.253936Z",
+        "updated_at": "2026-09-03T12:25:07.253957Z",
+        "draft_created_at": "2026-09-03T12:22:08.555375Z",
+        "lead_time": 298.92,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e25ba63f-42d8-441b-8541-92141320a882",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 11,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425610Z",
+    "updated_at": "2026-09-03T12:25:07.282850Z",
+    "allow_skip": true,
+    "inner_id": 11,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 12,
+    "annotations": [
+      {
+        "id": 12,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking"
+              ]
+            },
+            "id": "aOwiczHD0K",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "vv6_1iD4Se",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:33:02.597520Z",
+        "updated_at": "2026-09-03T12:37:53.316286Z",
+        "draft_created_at": "2026-09-03T12:26:21.449679Z",
+        "lead_time": 479.389,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "406d5c18-e988-45d8-96a9-91baafe30f4e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425654Z",
+    "updated_at": "2026-09-03T12:37:53.346956Z",
+    "allow_skip": true,
+    "inner_id": 12,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 13,
+    "annotations": [
+      {
+        "id": 13,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking"
+              ]
+            },
+            "id": "BMF0HkmjBl",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "cnLe3--Mlp",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:37:45.671763Z",
+        "updated_at": "2026-09-03T12:37:45.671782Z",
+        "draft_created_at": "2026-09-03T12:33:30.708052Z",
+        "lead_time": 279.944,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "42ebad9a-c7ff-47b4-ae03-994e2be0f36f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 13,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425692Z",
+    "updated_at": "2026-09-03T12:37:45.695417Z",
+    "allow_skip": true,
+    "inner_id": 13,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 14,
+    "annotations": [
+      {
+        "id": 14,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Outdoor dining",
+                "Sightseeing",
+                "Skiing"
+              ]
+            },
+            "id": "oH5XUDpwvO",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "b0wUjKpas2",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:48:56.975052Z",
+        "updated_at": "2026-09-03T12:53:47.318432Z",
+        "draft_created_at": "2026-09-03T12:38:21.368995Z",
+        "lead_time": 672.5400000000001,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "a74fed0c-cd9a-4376-91d8-f0c037a1a959",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 14,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425768Z",
+    "updated_at": "2026-09-03T12:53:47.348349Z",
+    "allow_skip": true,
+    "inner_id": 14,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 15,
+    "annotations": [
+      {
+        "id": 15,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Sightseeing"
+              ]
+            },
+            "id": "CpWD18FLZF",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Leisure"
+              ]
+            },
+            "id": "bPA0p-Mgbd",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:53:35.490094Z",
+        "updated_at": "2026-09-03T12:53:35.490113Z",
+        "draft_created_at": "2026-09-03T12:49:36.852111Z",
+        "lead_time": 276.501,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6d27840f-6c1d-448a-b114-58dfe2932cd7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 15,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425837Z",
+    "updated_at": "2026-09-03T12:53:35.511193Z",
+    "allow_skip": true,
+    "inner_id": 15,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 16,
+    "annotations": [
+      {
+        "id": 16,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Running"
+              ]
+            },
+            "id": "GVe70YcAdi",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Lifestyle"
+              ]
+            },
+            "id": "cXjHlC-2BT",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T12:59:39.379636Z",
+        "updated_at": "2026-09-03T12:59:39.379654Z",
+        "draft_created_at": "2026-09-03T12:54:18.422126Z",
+        "lead_time": 349.6,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "e7dfd741-274b-45fb-a2c9-6ecaff9fafa2",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 16,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425879Z",
+    "updated_at": "2026-09-03T12:59:39.401397Z",
+    "allow_skip": true,
+    "inner_id": 16,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 17,
+    "annotations": [
+      {
+        "id": 17,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Gold panning"
+              ]
+            },
+            "id": "iw2wSmqY7-",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T13:00:42.644453Z",
+        "updated_at": "2026-09-03T13:00:42.644480Z",
+        "draft_created_at": "2026-09-03T13:00:22.927451Z",
+        "lead_time": 61.225,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "c054ac14-a324-4153-bdae-228178baacea",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425910Z",
+    "updated_at": "2026-09-03T13:00:42.666627Z",
+    "allow_skip": true,
+    "inner_id": 17,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 18,
+    "annotations": [
+      {
+        "id": 18,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining"
+              ]
+            },
+            "id": "bfIez0MfeZ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "zrXA6N8182",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-03T13:06:55.748526Z",
+        "updated_at": "2026-09-03T13:06:55.748545Z",
+        "draft_created_at": "2026-09-03T13:01:39.642852Z",
+        "lead_time": 369.857,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "bcadfa1c-8de0-4d6e-acbd-dd8c22a03ecd",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.425990Z",
+    "updated_at": "2026-09-03T13:06:55.772740Z",
+    "allow_skip": true,
+    "inner_id": 18,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 19,
+    "annotations": [
+      {
+        "id": 19,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Outdoor dining",
+                "Nature photography"
+              ]
+            },
+            "id": "abPBcjzrE-",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Creative expression in nature",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "xYEOGSSPui",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T06:40:51.094870Z",
+        "updated_at": "2026-09-08T06:40:51.094894Z",
+        "draft_created_at": "2026-09-08T06:34:52.114853Z",
+        "lead_time": 402.528,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "57cb9e26-d66c-45d3-8df9-833b2f227b31",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 19,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426105Z",
+    "updated_at": "2026-09-08T06:40:51.118792Z",
+    "allow_skip": true,
+    "inner_id": 19,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 20,
+    "annotations": [
+      {
+        "id": 20,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Boating",
+                "Fishing"
+              ]
+            },
+            "id": "Gd4r4SynbO",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature skill development"
+              ]
+            },
+            "id": "9_MHyomDkJ",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T06:45:54.397937Z",
+        "updated_at": "2026-09-08T07:03:58.854092Z",
+        "draft_created_at": "2026-09-08T06:41:14.521933Z",
+        "lead_time": 325.384,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0e691db2-a5ae-403a-839a-4c606c7f8070",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 20,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426160Z",
+    "updated_at": "2026-09-08T07:03:58.886264Z",
+    "allow_skip": true,
+    "inner_id": 20,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 21,
+    "annotations": [
+      {
+        "id": 21,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Nature skill development"
+              ]
+            },
+            "id": "vYCpjC7Nno",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Outdoor dining",
+                "Hiking",
+                "Sightseeing"
+              ]
+            },
+            "id": "P3c5hGbZGD",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T06:57:13.116407Z",
+        "updated_at": "2026-09-08T06:57:13.116427Z",
+        "draft_created_at": "2026-09-08T06:47:02.617731Z",
+        "lead_time": 410.41700000000003,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5d097a1a-2058-42b9-8e33-244374181797",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 21,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426216Z",
+    "updated_at": "2026-09-08T06:57:13.137735Z",
+    "allow_skip": true,
+    "inner_id": 21,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 22,
+    "annotations": [
+      {
+        "id": 22,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Nature photography",
+                "Sightseeing",
+                "Swimming"
+              ]
+            },
+            "id": "hLc70qQVKI",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "X7vK0RgW54",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:03:48.924828Z",
+        "updated_at": "2026-09-08T07:03:48.924847Z",
+        "draft_created_at": "2026-09-08T07:00:01.177642Z",
+        "lead_time": 393.727,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "1790345a-7792-400a-99a9-6a6c0e5ca46a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 22,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426252Z",
+    "updated_at": "2026-09-08T07:03:48.946998Z",
+    "allow_skip": true,
+    "inner_id": 22,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 23,
+    "annotations": [
+      {
+        "id": 23,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Sightseeing"
+              ]
+            },
+            "id": "UUN8t3iDHV",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "5rIYm8dbsX",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:07:26.626033Z",
+        "updated_at": "2026-09-08T07:07:26.626056Z",
+        "draft_created_at": "2026-09-08T07:04:17.653280Z",
+        "lead_time": 205.756,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "2bc56cf8-0337-4868-af76-b24ec78413f5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 23,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426284Z",
+    "updated_at": "2026-09-08T07:07:26.649781Z",
+    "allow_skip": true,
+    "inner_id": 23,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 24,
+    "annotations": [
+      {
+        "id": 24,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Leisure"
+              ]
+            },
+            "id": "Veztgqnx6K",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Hiking"
+              ]
+            },
+            "id": "Cm_ndiDFTf",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:23:53.145421Z",
+        "updated_at": "2026-09-08T07:23:53.145441Z",
+        "draft_created_at": "2026-09-08T07:07:52.833529Z",
+        "lead_time": 984.916,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "99fafdc9-63b9-4be0-b6db-bfb0c274ede6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 24,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426324Z",
+    "updated_at": "2026-09-08T07:23:53.169294Z",
+    "allow_skip": true,
+    "inner_id": 24,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 25,
+    "annotations": [
+      {
+        "id": 25,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Boating",
+                "Camping",
+                "Outdoor dining",
+                "Fishing",
+                "Swimming",
+                "Wood chopping"
+              ]
+            },
+            "id": "koDzO807SI",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "cz_6ZH3d4-",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:33:15.236122Z",
+        "updated_at": "2026-09-08T07:33:15.236142Z",
+        "draft_created_at": "2026-09-08T07:24:09.811152Z",
+        "lead_time": 560.727,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "38dd1f46-7ae5-4601-8382-2648b916621e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 25,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426396Z",
+    "updated_at": "2026-09-08T07:33:15.258783Z",
+    "allow_skip": true,
+    "inner_id": 25,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 26,
+    "annotations": [
+      {
+        "id": 26,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking",
+                "Boating",
+                "Camping",
+                "Outdoor dining",
+                "Sledding"
+              ]
+            },
+            "id": "LnYqDnWBrI",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Creative expression in nature",
+                "Nature skill development"
+              ]
+            },
+            "id": "UJ6_xRmZ6S",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:46:56.611777Z",
+        "updated_at": "2026-09-08T07:49:27.160330Z",
+        "draft_created_at": "2026-09-08T07:33:42.935185Z",
+        "lead_time": 815.078,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6af98d3e-54af-4358-8cb4-3e254c86e09a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 26,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426484Z",
+    "updated_at": "2026-09-08T07:49:27.190582Z",
+    "allow_skip": true,
+    "inner_id": 26,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 27,
+    "annotations": [
+      {
+        "id": 27,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Dog walking",
+                "Hiking",
+                "Wood chopping"
+              ]
+            },
+            "id": "bylP65vPl5",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Leisure"
+              ]
+            },
+            "id": "zalRbG8p_d",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T07:51:55.959724Z",
+        "updated_at": "2026-09-08T07:51:55.959744Z",
+        "draft_created_at": "2026-09-08T07:47:32.070143Z",
+        "lead_time": 283.402,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "24c2c0d8-4ee5-44e4-a4b5-412571865277",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 27,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426523Z",
+    "updated_at": "2026-09-08T07:51:55.981331Z",
+    "allow_skip": true,
+    "inner_id": 27,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 28,
+    "annotations": [
+      {
+        "id": 28,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Fishing",
+                "Hiking",
+                "Nature photography",
+                "Outdoor dining",
+                "Sauna",
+                "Sightseeing",
+                "Skiing"
+              ]
+            },
+            "id": "Ge_Loftgkp",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "r-datGSUKR",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T08:09:14.786479Z",
+        "updated_at": "2026-09-08T08:09:14.786503Z",
+        "draft_created_at": "2026-09-08T07:52:28.785860Z",
+        "lead_time": 1029.918,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "410fd6d1-40e9-4f58-99f0-de956e722c97",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 28,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426570Z",
+    "updated_at": "2026-09-08T08:09:14.812219Z",
+    "allow_skip": true,
+    "inner_id": 28,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 29,
+    "annotations": [
+      {
+        "id": 29,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Hiking",
+                "Swimming"
+              ]
+            },
+            "id": "O4rq2gGcAZ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "j7ZYo6OlGh",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T08:18:25.751230Z",
+        "updated_at": "2026-09-08T08:18:25.751249Z",
+        "draft_created_at": "2026-09-08T08:11:06.461780Z",
+        "lead_time": 479.69,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d6d01462-180b-4708-a702-4c3c4304b894",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 29,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426650Z",
+    "updated_at": "2026-09-08T08:18:25.775267Z",
+    "allow_skip": true,
+    "inner_id": 29,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 30,
+    "annotations": [
+      {
+        "id": 30,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Sightseeing"
+              ]
+            },
+            "id": "mnnCxf_aWJ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Relaxation"
+              ]
+            },
+            "id": "BKLnH95SBy",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-08T08:21:45.983807Z",
+        "updated_at": "2026-09-08T08:21:45.983825Z",
+        "draft_created_at": "2026-09-08T08:19:12.466652Z",
+        "lead_time": 198.531,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0263fe7c-f34a-4f04-8eda-0042bda1083e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 30,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426682Z",
+    "updated_at": "2026-09-08T08:21:46.007453Z",
+    "allow_skip": true,
+    "inner_id": 30,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 31,
+    "annotations": [
+      {
+        "id": 31,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Skiing"
+              ]
+            },
+            "id": "J4AFrCPGAb",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "yyUbsz62gj",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T10:48:35.003762Z",
+        "updated_at": "2026-09-09T10:48:35.003779Z",
+        "draft_created_at": "2026-09-09T10:48:12.773596Z",
+        "lead_time": 1135.389,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d024f740-7026-4f52-acf0-d1ded7844d23",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 31,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426736Z",
+    "updated_at": "2026-09-09T10:48:35.034452Z",
+    "allow_skip": true,
+    "inner_id": 31,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 32,
+    "annotations": [
+      {
+        "id": 32,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Fishing"
+              ]
+            },
+            "id": "2iIZ1EXU4m",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Nature skill development"
+              ]
+            },
+            "id": "bzythnybot",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T10:56:23.238120Z",
+        "updated_at": "2026-09-09T10:56:23.238149Z",
+        "draft_created_at": "2026-09-09T10:50:02.524039Z",
+        "lead_time": 465.009,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b71235fd-6ea5-48d7-9939-77a6f1e13ea7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 32,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426801Z",
+    "updated_at": "2026-09-09T10:56:23.268650Z",
+    "allow_skip": true,
+    "inner_id": 32,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 33,
+    "annotations": [
+      {
+        "id": 33,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Sledding"
+              ]
+            },
+            "id": "CVTtsb0BOg",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure"
+              ]
+            },
+            "id": "isp8VVMrln",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:04:39.781977Z",
+        "updated_at": "2026-09-09T11:04:39.781994Z",
+        "draft_created_at": "2026-09-09T10:56:40.472705Z",
+        "lead_time": 494.467,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6ad735d6-1be8-44bc-8315-d1ca90e70123",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 33,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426840Z",
+    "updated_at": "2026-09-09T11:04:39.808533Z",
+    "allow_skip": true,
+    "inner_id": 33,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 34,
+    "annotations": [
+      {
+        "id": 34,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking",
+                "Camping",
+                "Outdoor dining",
+                "Wood chopping"
+              ]
+            },
+            "id": "RMl3wvuoFd",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "XftACoZzrr",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:09:28.392893Z",
+        "updated_at": "2026-09-09T11:09:28.392912Z",
+        "draft_created_at": "2026-09-09T11:05:11.913925Z",
+        "lead_time": 286.28,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3c04ac0e-9985-40a0-a31a-aad852f02a1f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 34,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426877Z",
+    "updated_at": "2026-09-09T11:09:28.415232Z",
+    "allow_skip": true,
+    "inner_id": 34,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 35,
+    "annotations": [
+      {
+        "id": 35,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Nature photography"
+              ]
+            },
+            "id": "nuClXXroqZ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature skill development"
+              ]
+            },
+            "id": "EtbKvrOVDd",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:16:30.684552Z",
+        "updated_at": "2026-09-09T11:16:30.684569Z",
+        "draft_created_at": "2026-09-09T11:09:47.574995Z",
+        "lead_time": 419.905,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3c8dd22e-9f15-4cbc-a2d3-0d74182ca79e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 35,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426943Z",
+    "updated_at": "2026-09-09T11:16:30.707565Z",
+    "allow_skip": true,
+    "inner_id": 35,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 36,
+    "annotations": [
+      {
+        "id": 36,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Outdoor dining",
+                "Skiing"
+              ]
+            },
+            "id": "uUdlvxqSB_",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "pamS3Pj-hW",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:22:28.720763Z",
+        "updated_at": "2026-09-09T11:22:28.720782Z",
+        "draft_created_at": "2026-09-09T11:17:10.830514Z",
+        "lead_time": 356.495,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "fc7c0383-8069-4674-bba2-db52b01cb99e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 36,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.426970Z",
+    "updated_at": "2026-09-09T11:22:28.743402Z",
+    "allow_skip": true,
+    "inner_id": 36,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 37,
+    "annotations": [
+      {
+        "id": 37,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Hiking",
+                "Swimming"
+              ]
+            },
+            "id": "AeZv09jqpD",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "N9eRvlBeiS",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:41:06.898103Z",
+        "updated_at": "2026-09-09T11:41:06.898120Z",
+        "draft_created_at": "2026-09-09T11:24:54.732600Z",
+        "lead_time": 1107.18,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "01bdf1f3-d080-4304-80a5-baea1b4d0767",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 37,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427039Z",
+    "updated_at": "2026-09-09T11:41:06.920472Z",
+    "allow_skip": true,
+    "inner_id": 37,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 38,
+    "annotations": [
+      {
+        "id": 38,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Hiking",
+                "Sightseeing",
+                "Wood chopping"
+              ]
+            },
+            "id": "_G6cno-Y19",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "1xYCYIppmn",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:49:52.915289Z",
+        "updated_at": "2026-09-09T11:49:52.915345Z",
+        "draft_created_at": "2026-09-09T11:41:37.108535Z",
+        "lead_time": 523.042,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "0279e618-860b-46b5-b16f-551221f05786",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 38,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427104Z",
+    "updated_at": "2026-09-09T11:49:52.937997Z",
+    "allow_skip": true,
+    "inner_id": 38,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 39,
+    "annotations": [
+      {
+        "id": 39,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking",
+                "Boating",
+                "Camping",
+                "Sightseeing"
+              ]
+            },
+            "id": "hrpSpWGP8B",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Lifestyle",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "JA8u9PVBaM",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T11:57:14.086429Z",
+        "updated_at": "2026-09-09T11:57:14.086448Z",
+        "draft_created_at": "2026-09-09T11:50:18.750982Z",
+        "lead_time": 439.451,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "209fcd0e-1047-4f35-8c91-6971b968be1c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 39,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427186Z",
+    "updated_at": "2026-09-09T11:57:14.107640Z",
+    "allow_skip": true,
+    "inner_id": 39,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 40,
+    "annotations": [
+      {
+        "id": 40,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Nature product collection",
+                "Vanlife traveling",
+                "Wood chopping"
+              ]
+            },
+            "id": "Ny_-HzIqsO",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Leisure",
+                "Lifestyle",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "rbUaKU-3Zt",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T12:02:08.473781Z",
+        "updated_at": "2026-09-09T12:02:08.473803Z",
+        "draft_created_at": "2026-09-09T11:57:56.799234Z",
+        "lead_time": 292.2,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "3d573d4d-2a4c-4a35-a472-66f45e2e20fb",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 40,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427230Z",
+    "updated_at": "2026-09-09T12:02:08.496391Z",
+    "allow_skip": true,
+    "inner_id": 40,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 41,
+    "annotations": [
+      {
+        "id": 41,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Cultural and environmental education",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "1K2TA8eIeM",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Boating",
+                "Outdoor dining",
+                "Fishing",
+                "Hiking"
+              ]
+            },
+            "id": "j82E-6f94T",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T12:17:23.067683Z",
+        "updated_at": "2026-09-09T12:17:23.067702Z",
+        "draft_created_at": "2026-09-09T12:02:27.647318Z",
+        "lead_time": 913.004,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "a5346273-e298-4ffe-b507-1e96a8662244",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 41,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427363Z",
+    "updated_at": "2026-09-09T12:17:23.092858Z",
+    "allow_skip": true,
+    "inner_id": 41,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 42,
+    "annotations": [
+      {
+        "id": 42,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Nature photography",
+                "Outdoor dining",
+                "Snowshoeing"
+              ]
+            },
+            "id": "cB7MUgWJ5L",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "e05Erb_Z9Q",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T12:20:15.179454Z",
+        "updated_at": "2026-09-09T12:20:15.179473Z",
+        "draft_created_at": "2026-09-09T12:17:53.374484Z",
+        "lead_time": 170.536,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "56b0b69e-0553-4a5f-a50a-f632e9e0fda7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 42,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427396Z",
+    "updated_at": "2026-09-09T12:20:15.200978Z",
+    "allow_skip": true,
+    "inner_id": 42,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 43,
+    "annotations": [
+      {
+        "id": 43,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Leisure",
+                "Nature aesthetic enjoyment"
+              ]
+            },
+            "id": "-hsarip5b3",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Hiking",
+                "Outdoor dining"
+              ]
+            },
+            "id": "JXbvKmlaAv",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-09T12:29:08.027110Z",
+        "updated_at": "2026-09-09T12:29:08.027126Z",
+        "draft_created_at": "2026-09-09T12:26:08.259216Z",
+        "lead_time": 213.729,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "f2123868-263e-4d90-8c62-65bef4e174c7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 43,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427426Z",
+    "updated_at": "2026-09-09T12:29:08.051112Z",
+    "allow_skip": true,
+    "inner_id": 43,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 44,
+    "annotations": [
+      {
+        "id": 44,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking",
+                "Nature photography"
+              ]
+            },
+            "id": "pFpQUQPOfj",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "ulYrUwftcE",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T10:35:26.665921Z",
+        "updated_at": "2026-09-10T10:35:26.665940Z",
+        "draft_created_at": "2026-09-10T10:25:36.421277Z",
+        "lead_time": 674.357,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "9bb9f05c-8576-4a42-b5b7-a348ee438d8b",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 44,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427464Z",
+    "updated_at": "2026-09-10T10:35:26.700899Z",
+    "allow_skip": true,
+    "inner_id": 44,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 45,
+    "annotations": [
+      {
+        "id": 45,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Outdoor dining",
+                "Hiking",
+                "Sightseeing",
+                "Wood chopping"
+              ]
+            },
+            "id": "2lnYtQGx15",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "7-TTJK8bDB",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T10:45:42.996406Z",
+        "updated_at": "2026-09-10T10:45:42.996428Z",
+        "draft_created_at": "2026-09-10T10:36:01.081090Z",
+        "lead_time": 607.074,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "1f938dc4-75a8-4b2c-8bb7-38d2fcbe0246",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 45,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427530Z",
+    "updated_at": "2026-09-10T10:45:43.020469Z",
+    "allow_skip": true,
+    "inner_id": 45,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 46,
+    "annotations": [
+      {
+        "id": 46,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Boating",
+                "Fishing",
+                "Sightseeing"
+              ]
+            },
+            "id": "7uAdip-1DO",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Cultural and environmental education",
+                "Leisure"
+              ]
+            },
+            "id": "OId8WUQ-kL",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T10:50:58.124686Z",
+        "updated_at": "2026-09-10T10:50:58.124712Z",
+        "draft_created_at": "2026-09-10T10:46:13.083770Z",
+        "lead_time": 298.372,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "dcf0b426-1f93-481e-a909-8fd0e594eb39",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 46,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427580Z",
+    "updated_at": "2026-09-10T10:50:58.146880Z",
+    "allow_skip": true,
+    "inner_id": 46,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 47,
+    "annotations": [
+      {
+        "id": 47,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Biking"
+              ]
+            },
+            "id": "Ou9mKhpALa",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure"
+              ]
+            },
+            "id": "8Su4SC0ynr",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T10:56:33.470974Z",
+        "updated_at": "2026-09-10T10:56:33.470994Z",
+        "draft_created_at": "2026-09-10T10:53:08.287329Z",
+        "lead_time": 333.537,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "50a2f11d-027f-4539-b9da-94b514fe9a09",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 47,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427621Z",
+    "updated_at": "2026-09-10T10:56:33.494757Z",
+    "allow_skip": true,
+    "inner_id": 47,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 48,
+    "annotations": [
+      {
+        "id": 48,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Bushcraft",
+                "Camping",
+                "Outdoor dining",
+                "Northern lights watching",
+                "Skiing"
+              ]
+            },
+            "id": "JpYXZWRf1R",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Lifestyle",
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "GAF2j04295",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T11:01:07.206238Z",
+        "updated_at": "2026-09-10T11:01:07.206257Z",
+        "draft_created_at": "2026-09-10T10:56:55.323262Z",
+        "lead_time": 272.386,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "047a0c4e-ce61-430e-97b5-f703bd160c76",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 48,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427647Z",
+    "updated_at": "2026-09-10T11:01:07.227796Z",
+    "allow_skip": true,
+    "inner_id": 48,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 49,
+    "annotations": [
+      {
+        "id": 49,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Orienteering",
+                "Outdoor dining",
+                "Skiing"
+              ]
+            },
+            "id": "YS61b7RfrQ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Adventure",
+                "Nature skill development"
+              ]
+            },
+            "id": "wofX2AYXXG",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T11:08:31.481641Z",
+        "updated_at": "2026-09-10T11:08:31.481665Z",
+        "draft_created_at": "2026-09-10T11:01:29.365278Z",
+        "lead_time": 442.867,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5e3a3f9a-e852-4f17-bcf5-2f4619600809",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 49,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427703Z",
+    "updated_at": "2026-09-10T11:08:31.513342Z",
+    "allow_skip": true,
+    "inner_id": 49,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 50,
+    "annotations": [
+      {
+        "id": 50,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "Camping",
+                "Hiking",
+                "Orienteering",
+                "Outdoor dining",
+                "Sightseeing"
+              ]
+            },
+            "id": "2NN_3UwJDJ",
+            "from_name": "activity",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "Nature aesthetic enjoyment",
+                "Nature skill development"
+              ]
+            },
+            "id": "_btb7J9KQD",
+            "from_name": "experience",
+            "to_name": "video",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-09-10T11:18:28.915804Z",
+        "updated_at": "2026-09-10T11:18:28.915824Z",
+        "draft_created_at": "2026-09-10T11:08:56.223145Z",
+        "lead_time": 595.778,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "669b055e-0c01-4c45-9dbc-f65cc52837b9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 50,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "meta": {},
+    "created_at": "2026-08-25T09:58:16.427759Z",
+    "updated_at": "2026-09-10T11:18:28.937691Z",
+    "allow_skip": true,
+    "inner_id": 50,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  }
+]
